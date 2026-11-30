@@ -19,8 +19,27 @@ mainNav?.querySelectorAll("a").forEach((link) => {
 const year = document.querySelector("#year");
 if (year) year.textContent = new Date().getFullYear();
 
+document.querySelectorAll("form[data-mailto-form]").forEach((form) => {
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const data = new FormData(form);
+    const lines = [];
+    data.forEach((value, key) => {
+      if (String(value).trim()) lines.push(`${key}: ${value}`);
+    });
+    const subject = form.dataset.subject || "Website inquiry";
+    const email = form.dataset.email || "hello@cynite.tech";
+    window.location.href = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join("\n"))}`;
+    const status = form.querySelector(".form-status");
+    if (status) {
+      status.hidden = false;
+      status.textContent = form.dataset.successMessage || "Your email app should open with the message ready to send.";
+    }
+  });
+});
+
 const motionTargets = document.querySelectorAll(
-  ".impact-intro, .stat-card, .manifesto-inner > *, .product-copy, .portrait-card, .features-heading > *, .feature-card, .workspace-copy, .app-scene, .belief-content > *, .footer-brand-block, .footer-column"
+  ".impact-intro, .stat-card, .manifesto-inner > *, .product-copy, .portrait-card, .features-heading > *, .feature-card, .workspace-copy, .app-scene, .belief-content > *, .footer-brand-block, .footer-column, .page-hero-content > *, .section-heading > *, .content-card, .price-card, .contact-item, .contact-form, .download-card, .cta-band-content > *, .legal-meta, .legal-callout"
 );
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 

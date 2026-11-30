@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Learn how to delete your Lucid AI account from the mobile app, desktop app, or by email, and what happens to your data." />
+    <meta name="theme-color" content="#101114" />
+    <title>Account Deletion — Lucid AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="brand" href="index.html" aria-label="Lucid AI home">Lucid AI</a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="products.html">Products</a>
+        <a href="features.html">Features</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="contacts.html">Contacts</a>
+        <a class="nav-cta" href="download.html">Download <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero" aria-labelledby="page-title">
+        <div class="section-wrap page-hero-content">
+          <p class="eyebrow">Account · Deletion</p>
+          <h1 id="page-title">Delete your account.</h1>
+          <p class="lede">You are in control of your Lucid AI account and the data connected to it. This page explains how to delete your account and what happens after you do.</p>
+          <div class="page-meta">
+            <span>Requests processed within 30 days</span>
+            <span>Available in the app or by email</span>
+            <a href="mailto:privacy@cynite.tech">privacy@cynite.tech</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section section-wrap">
+        <div class="legal-layout">
+          <aside class="legal-toc" aria-label="On this page">
+            <h2>On this page</h2>
+            <ol>
+              <li><a href="#before">Before you delete</a></li>
+              <li><a href="#mobile">Delete from the mobile app</a></li>
+              <li><a href="#desktop">Delete from the desktop app</a></li>
+              <li><a href="#email">Request deletion by email</a></li>
+              <li><a href="#deleted">What gets deleted</a></li>
+              <li><a href="#retained">What we may retain</a></li>
+              <li><a href="#timing">How long it takes</a></li>
+              <li><a href="#subscriptions">Subscriptions</a></li>
+              <li><a href="#contact-us">Need help?</a></li>
+            </ol>
+          </aside>
+
+          <article class="legal-body">
+            <p class="legal-callout"><strong>Please note:</strong> Account deletion is permanent. Once your account is deleted, your workspace, library, and history cannot be recovered. If you only want to remove some content or stop using a device, you can do that without deleting your account.</p>
+
+            <h2 id="before">1. Before you delete</h2>
+            <p>Take a moment to do a few things first so nothing catches you by surprise:</p>
+            <ul>
+              <li><strong>Export what you want to keep.</strong> Download or copy any documents, notes, or conversations you may need later.</li>
+              <li><strong>Cancel paid subscriptions.</strong> Deleting your account does not automatically cancel a subscription purchased through an app store.</li>
+              <li><strong>Sign out of shared devices.</strong> If you used Lucid on a shared or public device, remove your offline content by signing out and clearing the app’s data.</li>
+            </ul>
+
+            <h2 id="mobile">2. Delete from the mobile app</h2>
+            <p>You can delete your account directly from the Lucid AI mobile app on iOS or Android:</p>
+            <ol>
+              <li>Open the Lucid AI app and sign in to the account you want to delete.</li>
+              <li>Go to <strong>Settings</strong> from the bottom navigation or profile menu.</li>
+              <li>Open <strong>Account</strong>, then choose <strong>Delete account</strong>.</li>
+              <li>Review the information shown, confirm that you understand the action is permanent, and follow the prompts.</li>
+              <li>Complete the verification step to confirm the request.</li>
+            </ol>
+            <p>If you do not see the option, make sure your app is updated to the latest version. If it is still missing, you can use the email request below.</p>
+
+            <h2 id="desktop">3. Delete from the desktop app</h2>
+            <p>On Windows or macOS, the steps are similar:</p>
+            <ol>
+              <li>Open Lucid AI and sign in to your account.</li>
+              <li>Open <strong>Settings</strong> from your profile or the app menu.</li>
+              <li>Select <strong>Account</strong> and then <strong>Delete account</strong>.</li>
+              <li>Confirm the request and complete any verification prompts.</li>
+            </ol>
+            <p>Deleting on desktop removes your account for all devices. Offline content on each device is removed the next time that device connects to the internet.</p>
+
+            <h2 id="email">4. Request deletion by email</h2>
+            <p>If you cannot access the app, you can ask us to delete your account by email. Send your request from the email address connected to your Lucid AI account so we can verify ownership.</p>
+            <form class="contact-form" data-mailto-form data-email="privacy@cynite.tech" data-subject="Lucid AI account deletion request" data-success-message="Your email app should open with your deletion request ready to send. We will confirm once it is received.">
+              <div class="form-row">
+                <div class="field">
+                  <label for="delete-name">Full name</label>
+                  <input id="delete-name" name="Full name" type="text" autocomplete="name" required />
+                </div>
+                <div class="field">
+                  <label for="delete-email">Email on the account</label>
+                  <input id="delete-email" name="Account email" type="email" autocomplete="email" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="delete-platform">Primary platform</label>
+                  <select id="delete-platform" name="Platform">
+                    <option>iOS</option>
+                    <option>Android</option>
+                    <option>Windows</option>
+                    <option>macOS</option>
+                    <option>Website</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="delete-username">Display name (optional)</label>
+                  <input id="delete-username" name="Display name" type="text" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="delete-reason">Reason (optional)</label>
+                <textarea id="delete-reason" name="Reason" placeholder="Telling us why helps us improve. You can leave this blank."></textarea>
+              </div>
+              <button class="button button-dark" type="submit">Send deletion request <span aria-hidden="true">↗</span></button>
+              <p class="form-note">Submitting opens your email app with the request filled in. We may reply to verify your identity before deleting the account. You can also email <a href="mailto:privacy@cynite.tech?subject=Lucid%20AI%20account%20deletion%20request" style="color: #5b45c9;">privacy@cynite.tech</a> directly.</p>
+              <p class="form-status" hidden></p>
+            </form>
+
+            <h2 id="deleted">5. What gets deleted</h2>
+            <p>When your account is deleted, we remove the following from our active systems:</p>
+            <ul>
+              <li>Your account profile and sign-in details.</li>
+              <li>Your prompts, conversations, notes, and documents stored with the account.</li>
+              <li>Your library, history, and workspace preferences.</li>
+              <li>Offline content that has synced to your account.</li>
+            </ul>
+            <p>Content stored only on a device that never reconnects may remain on that device until the app is removed or its data is cleared.</p>
+
+            <h2 id="retained">6. What we may retain</h2>
+            <p>We may keep a limited amount of information where necessary to:</p>
+            <ul>
+              <li>Comply with legal, tax, and accounting obligations.</li>
+              <li>Resolve disputes and enforce our agreements.</li>
+              <li>Prevent fraud and abuse and maintain the security of the Services.</li>
+            </ul>
+            <p>Retained information is limited to what is necessary and is kept only for as long as required. It is not used for marketing.</p>
+
+            <h2 id="timing">7. How long it takes</h2>
+            <p>Deletion requests are typically processed within 30 days. You will receive a confirmation when the request is complete. Some backup copies may remain for a short additional period before they are overwritten through our normal backup cycles.</p>
+
+            <h2 id="subscriptions">8. Subscriptions</h2>
+            <p>If you subscribed through the Apple App Store or Google Play, manage or cancel the subscription in your app store account settings. Deleting your Lucid AI account does not automatically cancel store-billed subscriptions.</p>
+            <p>If you subscribed directly with us, contact <a href="mailto:sales@cynite.tech">sales@cynite.tech</a> so we can confirm the cancellation and any applicable refunds.</p>
+
+            <h2 id="contact-us">9. Need help?</h2>
+            <p>If you have trouble deleting your account or have questions about what will be removed, contact our privacy team:</p>
+            <p><strong>Cynite Technologies</strong><br />Privacy Team<br />Lusaka, Zambia<br /><a href="mailto:privacy@cynite.tech">privacy@cynite.tech</a></p>
+            <p>For general support, see our <a href="contacts.html">contacts page</a>. You can also read our <a href="privacy-policy.html">privacy policy</a> for more about how we handle your information.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="section-wrap footer-main">
+        <div class="footer-brand-block">
+          <a class="brand footer-brand" href="index.html" aria-label="Lucid AI home">
+            <img src="figma-assets/Lucid%20AI.png" alt="Lucid AI" loading="lazy" />
+          </a>
+          <p>Useful intelligence.<br />Wherever you are.</p>
+          <span class="company-name">A product by Cynite Technologies</span>
+        </div>
+        <div class="footer-links">
+          <div class="footer-column"><h3>Products</h3><a href="products.html">Lucid AI</a><a href="features.html">Offline workspace</a><a href="download.html">Mobile &amp; desktop</a></div>
+          <div class="footer-column"><h3>Research</h3><a href="features.html">Research overview</a><a href="privacy-policy.html">Safety approach</a><a href="privacy-policy.html">Privacy &amp; trust</a></div>
+          <div class="footer-column"><h3>Developers</h3><a href="contacts.html">Documentation</a><a href="contacts.html">Developer forum</a><a href="features.html">Resources</a></div>
+          <div class="footer-column"><h3>Company</h3><a href="index.html#about">About us</a><a href="contacts.html">Careers</a><a href="contacts.html">News</a></div>
+          <div class="footer-column"><h3>Business</h3><a href="pricing.html">Institutions</a><a href="contacts.html">Contact sales</a><a href="contacts.html">Partner network</a></div>
+          <div class="footer-column"><h3>Terms &amp; policies</h3><a href="terms-of-use.html">Terms of use</a><a href="privacy-policy.html">Privacy policy</a><a href="account-deletion.html">Account deletion</a></div>
+        </div>
+      </div>
+      <div class="section-wrap footer-bottom"><span>© <span id="year"></span> Cynite Technologies</span><a href="#top">Back to top ↑</a><span>Made for everywhere.</span></div>
+    </footer>
+  </body>
+</html>
